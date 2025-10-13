@@ -1,0 +1,57 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header>
+            <h1>Color Generator</h1>
+        </header>
+        <main class="pallete">
+            <form id="picker">
+                <div class="color-input">
+                     <input class="select-color" id="select-color" type="color">
+                     <select id="scheme">
+                        <option value="">Please choose an option</option>
+                        <option value="mononchrome-dark">Monochrome-dark</option>
+                        <option value="mononchrome-light">Monochrome-light</option>
+                        <option value="analogic">Analogic</option>
+                        <option value="complement">Complement</option>
+                        <option value="triad">Triad</option>
+                        <option value="quad">Quad</option>
+                    </select>
+
+                </div>
+               
+                <button type="submit" id="getcolor-btn">Get color scheme</button>
+            </form>
+            
+            <section class="colors-container" id="colors-container">
+                 <div class="color">
+                    <p class="hex">#1234</p>
+                </div>
+
+                <div class="color">
+                    <p class="hex">#1234</p>
+                </div>
+
+                <div class="color">
+                    <p class="hex">#1234</p>
+                </div>
+
+                <div class="color">
+                    <p class="hex">#1234</p>
+                </div>
+
+                <div class="color">
+                    <p class="hex">#1234</p>
+                </div>
+            </section>
+            
+        </main>
+        <script src="index.js"></script>
+    </body>
+</html> 
